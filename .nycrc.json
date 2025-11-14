@@ -1,11 +1,15 @@
 {
-  "extends": "@istanbuljs/nyc-config-babel",
-  "include": ["src/**/*.js", "src/**/*.jsx"],
-  "exclude": [
-    "**/*.test.js",
-    "src/index.js",
-    "src/reportWebVitals.js"
-  ],
-  "reporter": ["text", "lcov"],
-  "all": true
-}
+    "include": ["src/**/*.js", "src/**/*.jsx"],
+    "exclude": [
+      "**/*.test.js",
+      "**/__tests__/**",
+      "src/index.js",
+      "src/reportWebVitals.js",
+      "src/setupTests.js"
+    ],
+    "reporter": ["text", "lcov", "html"],
+    "all": true,
+    "check-coverage": false,
+    "sourceMap": false,
+    "instrument": false
+  }
