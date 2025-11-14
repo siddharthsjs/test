@@ -1,25 +1,15 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import FetchNoTimeout from "./components/FetchNoTimeout";
+import FetchWithTimeout from "./components/FetchWithTimeout";
+import FetchWithPromise from "./components/FetchWithPromise";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "30px" }}>
+      <h2>Fetch Examples</h2>
+      <FetchNoTimeout />
+      <FetchWithTimeout />
+      <FetchWithPromise />
     </div>
   );
 }
-
-export default App;
